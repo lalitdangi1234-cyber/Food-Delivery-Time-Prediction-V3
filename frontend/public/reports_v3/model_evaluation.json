@@ -1,0 +1,639 @@
+{
+    "project": "Food Delivery Time Prediction",
+    "version": "3.0",
+    "dataset_type": "Synthetic",
+    "selected_model": "Tuned Gradient Boosting Regressor",
+    "dataset": {
+        "total_records": 10000,
+        "training_records": 7000,
+        "validation_records": 1500,
+        "final_training_records": 8500,
+        "testing_records": 1500,
+        "input_features": 11,
+        "source": "Project-owned Python simulation",
+        "random_seed": 42
+    },
+    "metrics": {
+        "train_mae": 4.142591371801855,
+        "train_rmse": 5.431287425411043,
+        "train_r2": 0.9430079613476939,
+        "test_mae": 4.665831092469436,
+        "test_rmse": 6.107368091637442,
+        "test_r2": 0.9280164596099536,
+        "test_mape_pct": 9.744946382004253,
+        "r2_gap": 0.014991501737740331,
+        "baseline_mae": 16.6626,
+        "baseline_rmse": 23.23493361298887,
+        "baseline_r2": -0.04185644650985765,
+        "baseline_improvement_pct": 71.99818100134772
+    },
+    "hyperparameters": {
+        "alpha": 0.9,
+        "ccp_alpha": 0.0,
+        "criterion": "deprecated",
+        "init": null,
+        "learning_rate": 0.05,
+        "loss": "squared_error",
+        "max_depth": 4,
+        "max_features": 0.9,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 3,
+        "min_samples_split": 10,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 300,
+        "n_iter_no_change": null,
+        "random_state": 42,
+        "subsample": 0.9,
+        "tol": 0.0001,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "error_analysis": {
+        "within_5_minutes_pct": 63.06666666666667,
+        "within_10_minutes_pct": 90.86666666666666,
+        "within_15_minutes_pct": 97.6,
+        "median_absolute_error": 3.725645705015701,
+        "p90_absolute_error": 9.545312270270967,
+        "p95_absolute_error": 12.15888853004196,
+        "maximum_absolute_error": 30.079373494577005,
+        "mean_residual": -0.15767793705427036,
+        "non_positive_predictions": 0
+    },
+    "feature_importance": [
+        {
+            "Feature": "distance_km",
+            "Importance": 14.00279490563148,
+            "Importance_STD": 0.19461138421161125
+        },
+        {
+            "Feature": "vehicle_type",
+            "Importance": 4.08940264551792,
+            "Importance_STD": 0.14522771577991803
+        },
+        {
+            "Feature": "traffic_level",
+            "Importance": 4.0704448495591805,
+            "Importance_STD": 0.13050222396936192
+        },
+        {
+            "Feature": "restaurant_preparation_time_min",
+            "Importance": 3.0282278581992528,
+            "Importance_STD": 0.10860936615522249
+        },
+        {
+            "Feature": "multiple_deliveries",
+            "Importance": 1.4193484754304277,
+            "Importance_STD": 0.044333111052665485
+        },
+        {
+            "Feature": "weather",
+            "Importance": 0.9133378808358021,
+            "Importance_STD": 0.05994485961934284
+        },
+        {
+            "Feature": "is_festival",
+            "Importance": 0.21119726077349563,
+            "Importance_STD": 0.02729974229187045
+        },
+        {
+            "Feature": "delivery_person_rating",
+            "Importance": 0.09379114478675606,
+            "Importance_STD": 0.023717071061740085
+        },
+        {
+            "Feature": "is_weekend",
+            "Importance": 0.09230237695722252,
+            "Importance_STD": 0.02313473232171786
+        },
+        {
+            "Feature": "order_hour",
+            "Importance": 0.016689272096710894,
+            "Importance_STD": 0.0051784168531912415
+        },
+        {
+            "Feature": "delivery_person_age",
+            "Importance": 0.001342011412121824,
+            "Importance_STD": 0.006630289855769171
+        }
+    ],
+    "group_error_analysis": {
+        "traffic_level": [
+            {
+                "Category": "High",
+                "Records": 529,
+                "MAE": 4.847383296643604,
+                "RMSE": 6.383069376913526,
+                "R2": 0.9119182395826011
+            },
+            {
+                "Category": "Jam",
+                "Records": 311,
+                "MAE": 5.356285598335257,
+                "RMSE": 6.866250123765563,
+                "R2": 0.943401381200747
+            },
+            {
+                "Category": "Low",
+                "Records": 168,
+                "MAE": 4.177092749959348,
+                "RMSE": 5.681678072062256,
+                "R2": 0.8654143496005707
+            },
+            {
+                "Category": "Medium",
+                "Records": 492,
+                "MAE": 4.201065999398887,
+                "RMSE": 5.393285448746214,
+                "R2": 0.8930145010962898
+            }
+        ],
+        "weather": [
+            {
+                "Category": "Clear",
+                "Records": 857,
+                "MAE": 4.610813318082961,
+                "RMSE": 6.085181814037171,
+                "R2": 0.9127708261717362
+            },
+            {
+                "Category": "Cloudy",
+                "Records": 342,
+                "MAE": 4.465118106058641,
+                "RMSE": 5.646698607578592,
+                "R2": 0.9368243973566622
+            },
+            {
+                "Category": "Foggy",
+                "Records": 63,
+                "MAE": 4.352531430257889,
+                "RMSE": 5.42265685225038,
+                "R2": 0.9539437106604854
+            },
+            {
+                "Category": "Rainy",
+                "Records": 238,
+                "MAE": 5.2352930786922425,
+                "RMSE": 6.938632915787848,
+                "R2": 0.9358516660735862
+            }
+        ],
+        "vehicle_type": [
+            {
+                "Category": "Bicycle",
+                "Records": 148,
+                "MAE": 6.263346654924337,
+                "RMSE": 8.489080828962214,
+                "R2": 0.9393373538864938
+            },
+            {
+                "Category": "Motorcycle",
+                "Records": 830,
+                "MAE": 4.485733374626989,
+                "RMSE": 5.786296795025858,
+                "R2": 0.8991046968139891
+            },
+            {
+                "Category": "Scooter",
+                "Records": 522,
+                "MAE": 4.499257917308337,
+                "RMSE": 5.789234145672423,
+                "R2": 0.9190133145103526
+            }
+        ],
+        "is_weekend": [
+            {
+                "Category": "No",
+                "Records": 1062,
+                "MAE": 4.625242479601748,
+                "RMSE": 6.048750036239298,
+                "R2": 0.9288809304440575
+            },
+            {
+                "Category": "Yes",
+                "Records": 438,
+                "MAE": 4.764244578463694,
+                "RMSE": 6.247213650163514,
+                "R2": 0.9245786648480837
+            }
+        ],
+        "is_festival": [
+            {
+                "Category": "No",
+                "Records": 1397,
+                "MAE": 4.66447427034889,
+                "RMSE": 6.117402094810156,
+                "R2": 0.9208852149624833
+            },
+            {
+                "Category": "Yes",
+                "Records": 103,
+                "MAE": 4.684233815793727,
+                "RMSE": 5.969610409848066,
+                "R2": 0.9611158929795044
+            }
+        ],
+        "multiple_deliveries": [
+            {
+                "Category": "No",
+                "Records": 1145,
+                "MAE": 4.519186673179608,
+                "RMSE": 5.895020360596027,
+                "R2": 0.9257172290837051
+            },
+            {
+                "Category": "Yes",
+                "Records": 355,
+                "MAE": 5.138810980038039,
+                "RMSE": 6.746875964759799,
+                "R2": 0.9214404784142608
+            }
+        ]
+    },
+    "extreme_delivery_analysis": [
+        {
+            "Group": "100 minutes or less",
+            "Records": 1442,
+            "MAE": 4.522431496614658,
+            "RMSE": 5.893612464375362
+        },
+        {
+            "Group": "Above 100 minutes",
+            "Records": 58,
+            "MAE": 8.231041734238243,
+            "RMSE": 10.053757598118233
+        }
+    ],
+    "initial_model_comparison": [
+        {
+            "Model": "HistGradientBoosting",
+            "Train_MAE": 3.888077599641555,
+            "Train_RMSE": 5.0919429850662095,
+            "Train_R2": 0.9492740300628495,
+            "Validation_MAE": 4.795210703566976,
+            "Validation_RMSE": 6.551828614371442,
+            "Validation_R2": 0.9216230529886023,
+            "CV_MAE": 4.816607180973048,
+            "CV_MAE_STD": 0.05341312730409405,
+            "CV_RMSE": 6.409999262374429,
+            "CV_R2": 0.9194502796264968,
+            "R2_Gap": 0.02765097707424724,
+            "MAE_Gap": 0.9071331039254211,
+            "Training_Time_Seconds": 3.338859200011939,
+            "Model_File": "models\\v3_candidates\\histgradientboosting.pkl",
+            "Baseline_Improvement_Pct": 70.9570095600419
+        },
+        {
+            "Model": "Gradient Boosting",
+            "Train_MAE": 4.514590915237518,
+            "Train_RMSE": 5.976948260252804,
+            "Train_R2": 0.930108833607065,
+            "Validation_MAE": 4.867681800863864,
+            "Validation_RMSE": 6.663351636061464,
+            "Validation_R2": 0.9189321322556577,
+            "CV_MAE": 4.841104195000471,
+            "CV_MAE_STD": 0.04108631551559003,
+            "CV_RMSE": 6.488566331431921,
+            "CV_R2": 0.9174623015097548,
+            "R2_Gap": 0.011176701351407248,
+            "MAE_Gap": 0.3530908856263464,
+            "Training_Time_Seconds": 6.609116700012237,
+            "Model_File": "models\\v3_candidates\\gradient_boosting.pkl",
+            "Baseline_Improvement_Pct": 70.51807631683714
+        },
+        {
+            "Model": "Extra Trees",
+            "Train_MAE": 3.0333128231893904,
+            "Train_RMSE": 4.108986381480881,
+            "Train_R2": 0.9669681650852885,
+            "Validation_MAE": 5.224000904060011,
+            "Validation_RMSE": 7.052389024413169,
+            "Validation_R2": 0.9091895542529291,
+            "CV_MAE": 5.23107109021933,
+            "CV_MAE_STD": 0.0511387149409245,
+            "CV_RMSE": 7.041377284981448,
+            "CV_R2": 0.9027512838865217,
+            "R2_Gap": 0.057778610832359356,
+            "MAE_Gap": 2.1906880808706206,
+            "Training_Time_Seconds": 12.545906299958006,
+            "Model_File": "models\\v3_candidates\\extra_trees.pkl",
+            "Baseline_Improvement_Pct": 68.35997045925673
+        },
+        {
+            "Model": "Random Forest",
+            "Train_MAE": 3.1239386107168627,
+            "Train_RMSE": 4.294623959466902,
+            "Train_R2": 0.9639160908270081,
+            "Validation_MAE": 5.3098859508552465,
+            "Validation_RMSE": 7.2184623917386395,
+            "Validation_R2": 0.9048622925446145,
+            "CV_MAE": 5.437596016667383,
+            "CV_MAE_STD": 0.06998098501768697,
+            "CV_RMSE": 7.339459762887006,
+            "CV_R2": 0.8943024558093058,
+            "R2_Gap": 0.059053798282393655,
+            "MAE_Gap": 2.1859473401383838,
+            "Training_Time_Seconds": 13.749123699963093,
+            "Model_File": "models\\v3_candidates\\random_forest.pkl",
+            "Baseline_Improvement_Pct": 67.83979340193704
+        },
+        {
+            "Model": "Ridge Regression",
+            "Train_MAE": 6.422537701005044,
+            "Train_RMSE": 9.110611918402455,
+            "Train_R2": 0.837610333197834,
+            "Validation_MAE": 6.488960852067917,
+            "Validation_RMSE": 9.696324175315933,
+            "Validation_R2": 0.8283366675174677,
+            "CV_MAE": 6.442899166010202,
+            "CV_MAE_STD": 0.0897093055285648,
+            "CV_RMSE": 9.132405856825496,
+            "CV_R2": 0.836539915319386,
+            "R2_Gap": 0.00927366568036625,
+            "MAE_Gap": 0.06642315106287278,
+            "Training_Time_Seconds": 0.22080929996445775,
+            "Model_File": "models\\v3_candidates\\ridge_regression.pkl",
+            "Baseline_Improvement_Pct": 60.69853033742948
+        },
+        {
+            "Model": "Linear Regression",
+            "Train_MAE": 6.42398408185032,
+            "Train_RMSE": 9.110606242118443,
+            "Train_R2": 0.837610535548585,
+            "Validation_MAE": 6.490311620025932,
+            "Validation_RMSE": 9.69587444436225,
+            "Validation_R2": 0.8283525911855405,
+            "CV_MAE": 6.444721164780631,
+            "CV_MAE_STD": 0.08963795187771922,
+            "CV_RMSE": 9.132461982291353,
+            "CV_R2": 0.8365382681530505,
+            "R2_Gap": 0.009257944363044501,
+            "MAE_Gap": 0.06632753817561188,
+            "Training_Time_Seconds": 0.24638399994000793,
+            "Model_File": "models\\v3_candidates\\linear_regression.pkl",
+            "Baseline_Improvement_Pct": 60.69034918683644
+        },
+        {
+            "Model": "Decision Tree",
+            "Train_MAE": 4.264639332017574,
+            "Train_RMSE": 5.659749242711116,
+            "Train_R2": 0.937330291346774,
+            "Validation_MAE": 6.587115927294297,
+            "Validation_RMSE": 8.926941835370556,
+            "Validation_R2": 0.8544980894904947,
+            "CV_MAE": 6.678747465903636,
+            "CV_MAE_STD": 0.11431078101555431,
+            "CV_RMSE": 8.914194317117634,
+            "CV_R2": 0.8442327610868595,
+            "R2_Gap": 0.08283220185627937,
+            "MAE_Gap": 2.322476595276723,
+            "Training_Time_Seconds": 0.3646632998716086,
+            "Model_File": "models\\v3_candidates\\decision_tree.pkl",
+            "Baseline_Improvement_Pct": 60.104037814022206
+        },
+        {
+            "Model": "KNN Regressor",
+            "Train_MAE": 2.0570046701985842e-07,
+            "Train_RMSE": 8.472221675543484e-07,
+            "Train_R2": 0.9999999999999986,
+            "Validation_MAE": 7.701049923865625,
+            "Validation_RMSE": 11.3789708943297,
+            "Validation_R2": 0.7635881405728904,
+            "CV_MAE": 7.59954772201422,
+            "CV_MAE_STD": 0.06768556728226782,
+            "CV_RMSE": 11.116611127470431,
+            "CV_R2": 0.7577002684082068,
+            "R2_Gap": 0.23641185942710818,
+            "MAE_Gap": 7.701049718165158,
+            "Training_Time_Seconds": 0.5545485999900848,
+            "Model_File": "models\\v3_candidates\\knn_regressor.pkl",
+            "Baseline_Improvement_Pct": 53.3573114628527
+        },
+        {
+            "Model": "Median Baseline",
+            "Train_MAE": 16.303600000000003,
+            "Train_RMSE": 23.04025117670626,
+            "Train_R2": -0.03857464115694098,
+            "Validation_MAE": 16.51073333333333,
+            "Validation_RMSE": 23.774732105045192,
+            "Validation_R2": -0.032035293800795506,
+            "CV_MAE": 16.305457142857144,
+            "CV_MAE_STD": 0.36407233694777236,
+            "CV_RMSE": 23.037999567284196,
+            "CV_R2": -0.03899578540169539,
+            "R2_Gap": -0.006539347356145475,
+            "MAE_Gap": 0.20713333333332784,
+            "Training_Time_Seconds": 0.3055390000808984,
+            "Model_File": "models\\v3_candidates\\median_baseline.pkl",
+            "Baseline_Improvement_Pct": 0.0
+        }
+    ],
+    "tuned_model_comparison": [
+        {
+            "Model": "Gradient Boosting",
+            "Initial_Validation_MAE": 4.867681800863864,
+            "Train_MAE": 4.074045833764456,
+            "Train_RMSE": 5.328204805245165,
+            "Train_R2": 0.9444575394325949,
+            "Validation_MAE": 4.718558661701653,
+            "Validation_RMSE": 6.433264580697734,
+            "Validation_R2": 0.9244340560764641,
+            "CV_MAE": 4.744291826969066,
+            "CV_MAE_STD": 0.03030771139758673,
+            "R2_Gap": 0.0200234833561308,
+            "MAE_Gap": 0.6445128279371977,
+            "Tuning_Improvement_Pct": 3.063535071987372,
+            "Baseline_Improvement_Pct": 71.42126538876738,
+            "Tuning_Time_Seconds": 145.03883019997738,
+            "Model_File": "models\\v3_candidates\\tuned\\tuned_gradient_boosting.pkl"
+        },
+        {
+            "Model": "HistGradientBoosting",
+            "Initial_Validation_MAE": 4.795210703566976,
+            "Train_MAE": 4.056404902194179,
+            "Train_RMSE": 5.29727224296964,
+            "Train_R2": 0.9451005640935756,
+            "Validation_MAE": 4.728537294758387,
+            "Validation_RMSE": 6.47255003922042,
+            "Validation_R2": 0.9235083341836585,
+            "CV_MAE": 4.762130142675124,
+            "CV_MAE_STD": 0.029771215331214036,
+            "R2_Gap": 0.02159222990991705,
+            "MAE_Gap": 0.6721323925642082,
+            "Tuning_Improvement_Pct": 1.3904166663415556,
+            "Baseline_Improvement_Pct": 71.36082813952306,
+            "Tuning_Time_Seconds": 71.48186079994775,
+            "Model_File": "models\\v3_candidates\\tuned\\tuned_histgradientboosting.pkl"
+        },
+        {
+            "Model": "Extra Trees",
+            "Initial_Validation_MAE": 5.224000904060011,
+            "Train_MAE": 3.2360565031709023,
+            "Train_RMSE": 4.370263359691966,
+            "Train_R2": 0.9626338361509268,
+            "Validation_MAE": 5.107231462123836,
+            "Validation_RMSE": 7.013183272941429,
+            "Validation_R2": 0.9101964174704411,
+            "CV_MAE": 5.126814489707117,
+            "CV_MAE_STD": 0.050376397017475504,
+            "R2_Gap": 0.05243741868048568,
+            "MAE_Gap": 1.8711749589529334,
+            "Tuning_Improvement_Pct": 2.2352492673847735,
+            "Baseline_Improvement_Pct": 69.06720398776653,
+            "Tuning_Time_Seconds": 232.60234400001355,
+            "Model_File": "models\\v3_candidates\\tuned\\tuned_extra_trees.pkl"
+        }
+    ],
+    "sample_prediction_min": 28.595072502200956,
+    "limitations": [
+        "Evaluation is based on synthetic data.",
+        "The simulation assumptions are not externally validated.",
+        "Real-world prediction accuracy is not established.",
+        "Extreme delivery conditions may produce larger errors.",
+        "Test-set feature importance is descriptive only.",
+        "The final test set must not be used for further tuning."
+    ],
+    "graphs": [
+        {
+            "filename": "01_initial_model_comparison.png",
+            "title": "Initial Model Comparison",
+            "category": "Model Evaluation"
+        },
+        {
+            "filename": "02_hyperparameter_tuning.png",
+            "title": "Hyperparameter Tuning Improvement",
+            "category": "Model Evaluation"
+        },
+        {
+            "filename": "03_actual_vs_predicted.png",
+            "title": "Actual vs Predicted",
+            "category": "Model Evaluation"
+        },
+        {
+            "filename": "04_residual_analysis.png",
+            "title": "Residual Analysis",
+            "category": "Model Evaluation"
+        },
+        {
+            "filename": "05_residual_distribution.png",
+            "title": "Residual Distribution",
+            "category": "Model Evaluation"
+        },
+        {
+            "filename": "06_absolute_error_distribution.png",
+            "title": "Absolute Error Distribution",
+            "category": "Model Evaluation"
+        },
+        {
+            "filename": "07_prediction_error_tolerance.png",
+            "title": "Prediction Error Tolerance",
+            "category": "Model Evaluation"
+        },
+        {
+            "filename": "08_feature_importance.png",
+            "title": "Permutation Feature Importance",
+            "category": "Model Evaluation"
+        },
+        {
+            "filename": "09_overfitting_analysis.png",
+            "title": "Overfitting Analysis",
+            "category": "Model Evaluation"
+        },
+        {
+            "filename": "10_baseline_improvement.png",
+            "title": "Baseline Improvement",
+            "category": "Model Evaluation"
+        },
+        {
+            "filename": "11_error_by_traffic.png",
+            "title": "Prediction Error by Traffic Level",
+            "category": "Model Evaluation"
+        },
+        {
+            "filename": "12_error_by_weather.png",
+            "title": "Prediction Error by Weather",
+            "category": "Model Evaluation"
+        },
+        {
+            "filename": "13_error_by_vehicle.png",
+            "title": "Prediction Error by Vehicle Type",
+            "category": "Model Evaluation"
+        },
+        {
+            "filename": "14_extreme_delivery_analysis.png",
+            "title": "Extreme Delivery Analysis",
+            "category": "Model Evaluation"
+        },
+        {
+            "filename": "15_cumulative_error.png",
+            "title": "Cumulative Error Distribution",
+            "category": "Model Evaluation"
+        },
+        {
+            "filename": "16_dataset_split.png",
+            "title": "Dataset Split",
+            "category": "Model Evaluation"
+        },
+        {
+            "filename": "eda_01_delivery_time_distribution.png",
+            "title": "Delivery Time Distribution",
+            "category": "Exploratory Data Analysis"
+        },
+        {
+            "filename": "eda_02_delivery_time_boxplot.png",
+            "title": "Delivery Time Boxplot",
+            "category": "Exploratory Data Analysis"
+        },
+        {
+            "filename": "eda_03_correlation_heatmap.png",
+            "title": "Correlation Heatmap",
+            "category": "Exploratory Data Analysis"
+        },
+        {
+            "filename": "eda_04_distance_vs_delivery_time.png",
+            "title": "Distance Vs Delivery Time",
+            "category": "Exploratory Data Analysis"
+        },
+        {
+            "filename": "eda_05_traffic_vs_delivery_time.png",
+            "title": "Traffic Vs Delivery Time",
+            "category": "Exploratory Data Analysis"
+        },
+        {
+            "filename": "eda_06_weather_vs_delivery_time.png",
+            "title": "Weather Vs Delivery Time",
+            "category": "Exploratory Data Analysis"
+        },
+        {
+            "filename": "eda_07_vehicle_vs_delivery_time.png",
+            "title": "Vehicle Vs Delivery Time",
+            "category": "Exploratory Data Analysis"
+        },
+        {
+            "filename": "eda_08_preparation_vs_delivery_time.png",
+            "title": "Preparation Vs Delivery Time",
+            "category": "Exploratory Data Analysis"
+        },
+        {
+            "filename": "eda_09_order_hour_analysis.png",
+            "title": "Order Hour Analysis",
+            "category": "Exploratory Data Analysis"
+        },
+        {
+            "filename": "eda_10_weekend_analysis.png",
+            "title": "Weekend Analysis",
+            "category": "Exploratory Data Analysis"
+        },
+        {
+            "filename": "eda_11_festival_analysis.png",
+            "title": "Festival Analysis",
+            "category": "Exploratory Data Analysis"
+        },
+        {
+            "filename": "eda_12_multiple_deliveries_analysis.png",
+            "title": "Multiple Deliveries Analysis",
+            "category": "Exploratory Data Analysis"
+        }
+    ]
+}

@@ -1,0 +1,78 @@
+# Python Virtual Environments
+venv/
+venv*/
+.venv/
+.venv*/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Frontend Dependencies
+node_modules/
+dist/
+build/
+.vite/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# IDE Configuration
+.vscode/
+.idea/
+
+# Local Dataset Files
+*.csv
+*.xlsx
+
+# Temporary Files
+Untitled.ipynb
+untitled.py
+*.tmp
+*.bak
+*.log
+
+# Backup Files
+*_backup.py
+backup/
+
+# Compressed Files
+*.zip
+*.rar
+*.7z
+
+# Testing Cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local alternative frontend
+/food_delivery_html_css_js (1)/
+
+# Unused root Node.js lock file
+/package-lock.json
+
+# Local dataset directory
+/dataset/
+
+# Local backup directories
+/backups/
+# Local prediction records
+/reports/test_predictions.csv
+
+# Local generated reports
+/reports/
+
+# V3 temporary candidate models
+/models/v3_candidates/
