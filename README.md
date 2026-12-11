@@ -1,5 +1,9 @@
 # Food Delivery Time Prediction — V3.0
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20Application-22c55e?style=for-the-badge)](https://food-delivery-time-prediction-v3.onrender.com)
+[![Backend API](https://img.shields.io/badge/Backend%20API-FastAPI-009688?style=for-the-badge&logo=fastapi)](https://food-delivery-time-prediction-v3-api.onrender.com)
+[![API Docs](https://img.shields.io/badge/API%20Docs-Swagger-85EA2D?style=for-the-badge&logo=swagger)](https://food-delivery-time-prediction-v3-api.onrender.com/docs)
+
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688)
@@ -852,24 +856,47 @@ successfully.
 
 ---
 
+
 ## Deployment Status
+
+Food Delivery Time Prediction V3.0 is publicly deployed on Render, with a React frontend and a FastAPI backend.
+
+### Live Application
+
+| Resource | Link |
+|---|---|
+| Live Website | [Launch Application](https://food-delivery-time-prediction-v3.onrender.com) |
+| Backend API | [Open API](https://food-delivery-time-prediction-v3-api.onrender.com) |
+| Swagger Documentation | [API Documentation](https://food-delivery-time-prediction-v3-api.onrender.com/docs) |
+| API Health Check | [Check Health](https://food-delivery-time-prediction-v3-api.onrender.com/health) |
+| GitHub Repository | [Source Code](https://github.com/lalitdangi1234-cyber/Food-Delivery-Time-Prediction-V3) |
+
+### Deployment Verification
 
 | Component | Status |
 |---|---|
 | Machine Learning Model | Completed |
-| Dataset Auditing | Completed |
-| Backend Development | Completed |
-| Automated API Testing | Passed |
-| Frontend Development | Completed |
-| Frontend Production Build | Passed |
-| Final Browser Verification | Pending |
-| Public Deployment | Pending |
+| FastAPI Backend | Live |
+| React Frontend | Live |
+| GitHub Repository | Published |
+| CORS Integration | Working |
+| Local API Tests | 56/56 Passed |
+| Live Sample Prediction | Passed - 28.6 minutes |
+| Public Deployment | Completed |
+| Full Browser Verification | In Progress |
 
-Live application URLs will be added
-after successful deployment and
-production verification.
+### Hosting Architecture
 
----
+- Frontend: React + Vite, hosted on Render Static Site.
+- Backend: FastAPI, hosted on Render Web Service.
+- Machine Learning: Tuned Gradient Boosting Regressor.
+- Communication: HTTPS REST API with configured CORS.
+- Version Control: Git and GitHub.
+
+> **Note:** The backend uses Render's free hosting plan. Initial requests may experience cold-start delays after inactivity.
+
+> **Dataset Disclaimer:** The model is trained and evaluated on reproducible synthetic data. Real-world delivery prediction accuracy has not been established.
+
 
 ## Model Limitations
 
